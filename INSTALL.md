@@ -1,28 +1,28 @@
 # Installing Megs on Windows 11
 
-Version 1.0.2 · about 5 minutes · no admin rights needed
+Version 1.0.3 · about 5 minutes · no admin rights needed
 
 ## 1. Download
 
-From the [v1.0.2 release](../../releases/tag/v1.0.2), download **`Megs-Setup-1.0.2.exe`** (116 MB).
+From the [v1.0.3 release](../../releases/tag/v1.0.3), download **`Megs-Setup-1.0.3.exe`** (<<SIZE-1.0.3>> MB).
 
-Already have Megs 1.0.0 or 1.0.1? Follow the same steps: the installer upgrades it in place and keeps your settings, chat history and keys.
+Already have Megs 1.0.0, 1.0.1 or 1.0.2? Follow the same steps: the installer upgrades it in place and keeps your settings, chat history and keys.
 
 ## 2. Check the download
 
 This confirms the file is exactly the one published here. Open **Terminal** in your Downloads folder (right-click an empty spot in File Explorer → **Open in Terminal**) and run:
 
 ```powershell
-(Get-FileHash .\Megs-Setup-1.0.2.exe -Algorithm SHA256).Hash -eq '19b7af7ead2a004f39ccd3d34fad46aa834ffec69f39b2522c9351101d1f3e81'
+(Get-FileHash .\Megs-Setup-1.0.3.exe -Algorithm SHA256).Hash -eq '<<SHA256-1.0.3>>'
 ```
 
 It must print **True**. If it prints **False**, delete the file and download it again. **Don't run an installer whose hash doesn't match.**
 
-To see the hash itself, run `Get-FileHash .\Megs-Setup-1.0.2.exe`. PowerShell prints it in capital letters, which is fine: the comparison above ignores case.
+To see the hash itself, run `Get-FileHash .\Megs-Setup-1.0.3.exe`. PowerShell prints it in capital letters, which is fine: the comparison above ignores case.
 
 ## 3. Run the installer
 
-Double-click `Megs-Setup-1.0.2.exe`. It installs for your Windows account only, so there's no admin prompt. It adds Megs to the Start menu and your desktop, and starts Megs when it finishes.
+Double-click `Megs-Setup-1.0.3.exe`. It installs for your Windows account only, so there's no admin prompt. It adds Megs to the Start menu and your desktop, and starts Megs when it finishes.
 
 ### "Windows protected your PC"
 
