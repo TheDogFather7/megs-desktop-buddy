@@ -4,7 +4,7 @@ Version 1.0.3 · about 5 minutes · no admin rights needed
 
 ## 1. Download
 
-From the [v1.0.3 release](../../releases/tag/v1.0.3), download **`Megs-Setup-1.0.3.exe`** (<<SIZE-1.0.3>> MB).
+From the [v1.0.3 release](../../releases/tag/v1.0.3), download **`Megs-Setup-1.0.3.exe`** (116 MB).
 
 Already have Megs 1.0.0, 1.0.1 or 1.0.2? Follow the same steps: the installer upgrades it in place and keeps your settings, chat history and keys.
 
@@ -13,7 +13,7 @@ Already have Megs 1.0.0, 1.0.1 or 1.0.2? Follow the same steps: the installer up
 This confirms the file is exactly the one published here. Open **Terminal** in your Downloads folder (right-click an empty spot in File Explorer → **Open in Terminal**) and run:
 
 ```powershell
-(Get-FileHash .\Megs-Setup-1.0.3.exe -Algorithm SHA256).Hash -eq '<<SHA256-1.0.3>>'
+(Get-FileHash .\Megs-Setup-1.0.3.exe -Algorithm SHA256).Hash -eq 'dfe5068c7df48a9f0dd4a49ae55e8cf27ba27437cef9dea7887a0533691c2711'
 ```
 
 It must print **True**. If it prints **False**, delete the file and download it again. **Don't run an installer whose hash doesn't match.**

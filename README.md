@@ -11,7 +11,7 @@ Get **`Megs-Setup-1.0.3.exe`** from the [v1.0.3 release](../../releases/tag/v1.0
 SHA-256 of the installer:
 
 ```
-<<SHA256-1.0.3>>  Megs-Setup-1.0.3.exe
+dfe5068c7df48a9f0dd4a49ae55e8cf27ba27437cef9dea7887a0533691c2711  Megs-Setup-1.0.3.exe
 ```
 
 **Requirements:** Windows 11 (64-bit) and an account with an LLM provider, or a local model server.
