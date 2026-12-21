@@ -31,7 +31,7 @@ These are already known, so you don't need to report them:
 In PowerShell, from the folder you saved the installer to:
 
 ```powershell
-(Get-FileHash .\Megs-Setup-1.0.4.exe -Algorithm SHA256).Hash -eq '<<SHA256-1.0.4>>'
+(Get-FileHash .\Megs-Setup-1.0.4.exe -Algorithm SHA256).Hash -eq '472df68b252eeeac430bc74b303d779aad3238727a589a52e865e1ae1310a4d9'
 ```
 
 It must print **True**. The hash is also on the [release page](../../releases/tag/v1.0.4). If you'd rather compare by eye, `Get-FileHash .\Megs-Setup-1.0.4.exe` prints it in capital letters, which is fine.
