@@ -6,17 +6,17 @@ You bring your own model: sign in with OpenRouter, paste an Anthropic, OpenAI or
 
 ## Download
 
-Get **`Megs-Setup-1.0.3.exe`** from the [v1.0.3 release](../../releases/tag/v1.0.3), then follow [INSTALL.md](INSTALL.md).
+Get **`Megs-Setup-1.0.4.exe`** from the [v1.0.4 release](../../releases/tag/v1.0.4), then follow [INSTALL.md](INSTALL.md).
 
 SHA-256 of the installer:
 
 ```
-dfe5068c7df48a9f0dd4a49ae55e8cf27ba27437cef9dea7887a0533691c2711  Megs-Setup-1.0.3.exe
+<<SHA256-1.0.4>>  Megs-Setup-1.0.4.exe
 ```
 
 **Requirements:** Windows 11 (64-bit) and an account with an LLM provider, or a local model server.
 
-**Already using Megs 1.0.0, 1.0.1 or 1.0.2?** Run the new installer. It upgrades Megs in place and keeps your settings, chat history and keys. 1.0.3 moves to a newer Electron and newer libraries and picks up their upstream security fixes, so please update.
+**Already using Megs 1.0.0, 1.0.1, 1.0.2 or 1.0.3?** Run the new installer. It upgrades Megs in place and keeps your settings, chat history and keys. 1.0.4 moves to a newer Electron and newer libraries and picks up their upstream security fixes, so please update. It also fixes a bug where a reply Megs couldn't format stopped the chat.
 
 > [!IMPORTANT]
 > The installer and app are **not code-signed**, so Windows SmartScreen will warn you, and Smart App Control will block Megs completely. Read [INSTALL.md](INSTALL.md) before you run it.
