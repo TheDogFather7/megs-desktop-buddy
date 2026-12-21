@@ -16,7 +16,7 @@ SHA-256 of the installer:
 
 **Requirements:** Windows 11 (64-bit) and an account with an LLM provider, or a local model server.
 
-**Already using Megs 1.0.0, 1.0.1, 1.0.2 or 1.0.3?** Run the new installer. It upgrades Megs in place and keeps your settings, chat history and keys. 1.0.4 moves to a newer Electron and newer libraries and picks up their upstream security fixes, so please update. It also fixes a bug where a reply Megs couldn't format stopped the chat.
+**Already using Megs 1.0.0, 1.0.1, 1.0.2 or 1.0.3?** Run the new installer. It upgrades Megs in place and keeps your settings, chat history and keys. 1.0.4 moves to a newer Electron and newer libraries and picks up their upstream security fixes, so please update. It also fixes a bug where the chat could freeze on a reply Megs couldn't format.
 
 > [!IMPORTANT]
 > The installer and app are **not code-signed**, so Windows SmartScreen will warn you, and Smart App Control will block Megs completely. Read [INSTALL.md](INSTALL.md) before you run it.
